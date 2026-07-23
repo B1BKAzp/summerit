@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Пори року</title>
+</head>
+<body>
+
+    <h1 id="title">Літо</h1>
+    
+    <p id="description">Літо — найжаркіша пора року з найдовшими днями. Це час для відпочинку на природі, сонячних днів та яскравих вражень.</p>
+    
+    <img id="season-img" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=400&q=80" alt="Літо" width="400" height="250">
+
+    <br><br>
+
+    <button onclick="showSpring()">Весна</button>
+    <button onclick="showSummer()">Літо</button>
+    <button onclick="showAutumn()">Осінь</button>
+    <button onclick="showWinter()">Зима</button>
+
+    <script>
+        function showSpring() {
+            document.getElementById('title').innerText = "Весна";
+            document.getElementById('description').innerText = "Весна — це пора пробудження природи та першого тепла. У цей час розквітають перші квітники, а дерева вкриваються зеленню.";
+            document.getElementById('season-img').src = "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=400&q=80";
+        }
+
+        function showSummer() {
+            document.getElementById('title').innerText = "Літо";
+            document.getElementById('description').innerText = "Літо — найжаркіша пора року з найдовшими днями. Це час для відпочинку на природі, сонячних днів та яскравих вражень.";
+            document.getElementById('season-img').src = "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=400&q=80";
+        }
+
+        function showAutumn() {
+            document.getElementById('title').innerText = "Осінь";
+            document.getElementById('description').innerText = "Осінь приносить з собою золоті барви та легку прохолоду. Листя на деревах стає помаранчевим і падає додолу.";
+            document.getElementById('season-img').src = "https://images.unsplash.com/photo-1507272931001-fc06c17e4f43?auto=format&fit=crop&w=400&q=80";
+        }
+
+        function showWinter() {
+            document.getElementById('title').innerText = "Зима";
+            document.getElementById('description').innerText = "Зима дарує нам білосніжні пейзажі та морозну свіжість. Земля вкривається м'яким сніговим килимом.";
+            document.getElementById('season-img').src = "https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?auto=format&fit=crop&w=400&q=80";
+        }
+    </script>
+
+</body>
+</html>
